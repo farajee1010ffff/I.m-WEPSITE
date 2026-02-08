@@ -1,0 +1,59 @@
+/* =========================================
+   1. CSS Reset & Base Styles
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   2. Main Layout (Default for Mobile)
+   ========================================= */
+.container {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.header, .footer {
+    padding: 20px;
+    text-align: center;
+}
+
+/* =========================================
+   3. Tablet Responsive (Width > 768px)
+   ========================================= */
+@media screen and (min-width: 768px) {
+    .container {
+        width: 85%;
+    }
+
+    .flex-group {
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+/* =========================================
+   4. Desktop Responsive (Width > 1024px)
+   ========================================= */
+@media screen and (min-width: 1024px) {
+    .container {
+        max-width: 1200px;
+    }
+    
+    .grid-system {
+        display: grid;
+        grid-template-columns: repeat(3, 1-fr);
+    }
+}
